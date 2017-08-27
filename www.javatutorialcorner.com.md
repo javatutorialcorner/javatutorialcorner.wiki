@@ -1,4 +1,4 @@
 ## Java Tutorial Corner
 
-[www.javatutorialcorner.com](www.javatutorialcorner.com)
+[http://www.javatutorialcorner.com](http://www.javatutorialcorner.com)
 
